@@ -1,7 +1,6 @@
 <img src="/images/DuckBat GitHub banner.png" title="banner">
-<h1 align="center"> Hello, my name is Khai! </h1>
+<h1 align="center">welcome to my sanctuary</h1>
 
-<p align="center">I'm a Bachelor of ICT at the Metropolia University of Applied Science.</p>
 
 <p align="center">
   <!-- <a href="mailto:khai.chan@outlook.com">Email</a>
@@ -16,7 +15,7 @@
 <hr>
 
 
-## 📈 My statistics
+## 📈 beautiful stats
 
 ![duckbat's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=duckbat&theme=react-dark&hide_border=true)
 [![DuckBat's GitHub stats](https://github-readme-stats.vercel.app/api?username=duckbat&show_icons=true&theme=transparent&rank_icon=github)](https://github.com/duckbat?tab=repositories)
