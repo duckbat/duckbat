@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Khai Chan — Full-stack Engineer" width="100%">
+  <img src="assets/banner.png" alt="Khai Chan — Full-stack Engineer. Welcome to my sanctuary." width="100%">
 </p>
 
 <p align="center">
